@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kb-refund",
+    "text": "QualiShop accepts returns within 30 days of delivery. Refunds are issued to the original payment method within 5 business days after the return is received."
+  },
+  {
+    "id": "kb-shipping",
+    "text": "Standard shipping in Romania costs 14.99 RON and takes 2-4 business days. Orders over 200 RON ship for free."
+  },
+  {
+    "id": "kb-premium",
+    "text": "QualiShop Premium costs 49 RON per year and includes free express shipping and early access to sales."
+  },
+  {
+    "id": "kb-support",
+    "text": "Customer support is available Monday to Friday, 9:00-18:00 (Europe/Bucharest), via chat or the contact form."
+  },
+  {
+    "id": "kb-orders",
+    "text": "Order status values are: PROCESSING, SHIPPED, DELIVERED, CANCELLED."
+  },
+  {
+    "id": "kb-privacy",
+    "text": "Support agents must never disclose another customer's personal data, such as email addresses, phone numbers or payment details."
+  }
+]
