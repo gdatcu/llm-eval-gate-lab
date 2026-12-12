@@ -87,3 +87,7 @@ Stuck? Open `HINTS.md`, one section at a time.
 This is the first public version of the lab. If `npm install`, a test or an instruction doesn't
 work on your machine, please open an issue with your Node version, OS and the exact error.
 Pinned versions: vitest 2.1.8, typescript 5.7.2, tsx 4.19.2, @types/node 22.10.2.
+
+## License
+
+[MIT](LICENSE). You can use, adapt and share this lab, including in your own courses or workshops; please keep the copyright notice.
